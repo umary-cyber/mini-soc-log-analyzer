@@ -1,4 +1,7 @@
-# Mini SOC Log Analyzer
+
+## Detection Rule
+
+An IP address# Mini SOC Log Analyzer
 
 A beginner-friendly Python project that analyzes authentication logs
 and identifies potentially suspicious login activity.
@@ -34,3 +37,7 @@ python3 analyzer.py
 ## Disclaimer
 
 Uses fictional sample logs for educational purposes.
+
+## testing results
+
+all 7 test cases were executed and passed successfully
